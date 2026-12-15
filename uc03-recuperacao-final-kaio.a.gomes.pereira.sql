@@ -46,3 +46,12 @@ UPDATE manutencao SET custo = 1350.00 WHERE numero = 2;
 DELETE FROM manutencao WHERE numero = 4;
 
 -- 11. Delete: Apagar a máquina 4, que foi vendida
+DELETE FROM maquina WHERE codigo = 4;
+
+-- 12. Delete: Apagar o setor 4, que foi desativado
+DELETE FROM setor WHERE codigo = 4;
+
+-- 13. Conferência: SELECT * de cada uma das três tabelas
+SELECT * FROM setor;
+SELECT * FROM maquina;
+SELECT * FROM manutencao;
